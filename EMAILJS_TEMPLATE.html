@@ -1,0 +1,64 @@
+<!--
+  EMAILJS TEMPLATE — Copy this into your EmailJS template editor
+  ═══════════════════════════════════════════════════════════════
+  Subject: 🎁 New Hamper Booking Request - C3 Studio
+
+  In EmailJS dashboard → Email Templates → Create Template
+  Paste the HTML below into the template body.
+  Use "HTML" mode (not plain text).
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: 'Poppins', Arial, sans-serif; background: #f9f9f9; margin: 0; padding: 0; }
+    .container { max-width: 600px; margin: 30px auto; background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+    .header { background: linear-gradient(135deg, #E889A9, #D4607F); padding: 36px 32px; text-align: center; color: white; }
+    .header h1 { margin: 0; font-size: 24px; font-weight: 700; }
+    .header p { margin: 8px 0 0; opacity: 0.9; font-size: 14px; }
+    .body { padding: 32px; }
+    .section-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #E889A9; margin: 24px 0 12px; border-bottom: 2px solid #F8DCE8; padding-bottom: 6px; }
+    .row { display: flex; align-items: flex-start; padding: 8px 0; border-bottom: 1px solid #fdf0f5; }
+    .row:last-child { border-bottom: none; }
+    .icon { font-size: 18px; width: 32px; flex-shrink: 0; }
+    .label { font-size: 12px; color: #A07090; font-weight: 600; min-width: 110px; }
+    .value { font-size: 14px; color: #2C1A24; font-weight: 500; }
+    .footer { background: #F8DCE8; padding: 20px 32px; text-align: center; font-size: 12px; color: #A07090; }
+    .badge { display: inline-block; background: #E889A9; color: white; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🎁 New Booking Request!</h1>
+    <p>C3 Studio — Custom Gift Hampers</p>
+    <span class="badge" style="background:rgba(255,255,255,0.2); margin-top:8px; display:inline-block;">{{submitted_at}}</span>
+  </div>
+
+  <div class="body">
+    <p style="font-size:15px; color:#2C1A24;">Hi Muskan! You have a new hamper booking request. 🌸</p>
+
+    <div class="section-title">👤 Customer Details</div>
+    <div class="row"><span class="icon">👤</span><span class="label">Name:</span><span class="value">{{from_name}}</span></div>
+    <div class="row"><span class="icon">📞</span><span class="label">Phone:</span><span class="value">{{from_phone}}</span></div>
+    <div class="row"><span class="icon">📧</span><span class="label">Email:</span><span class="value">{{from_email}}</span></div>
+
+    <div class="section-title">🎁 Booking Details</div>
+    <div class="row"><span class="icon">💰</span><span class="label">Budget:</span><span class="value">{{budget}}</span></div>
+    <div class="row"><span class="icon">📦</span><span class="label">Quantity:</span><span class="value">{{quantity}}</span></div>
+    <div class="row"><span class="icon">📅</span><span class="label">Event Date:</span><span class="value">{{event_date}}</span></div>
+    <div class="row"><span class="icon">🎉</span><span class="label">Occasion:</span><span class="value">{{occasion}}</span></div>
+    <div class="row"><span class="icon">📍</span><span class="label">Delivery:</span><span class="value">{{location}}</span></div>
+
+    <div class="section-title">📱 Technical Info</div>
+    <div class="row"><span class="icon">💻</span><span class="label">Device:</span><span class="value">{{device}}</span></div>
+  </div>
+
+  <div class="footer">
+    C3 Studio · mailc3studio@gmail.com · +91 93197 63966<br/>
+    This email was auto-generated from the C3 Studio booking website.
+  </div>
+</div>
+</body>
+</html>
